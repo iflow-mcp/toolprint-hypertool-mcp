@@ -1,11 +1,11 @@
 {
-  "name": "@toolprint/hypertool-mcp",
+  "name": "@iflow-mcp/toolprint-hypertool-mcp",
   "version": "0.0.46",
   "mcpName": "ai.toolprint/hypertool-mcp",
   "description": "HyperTool MCP proxy server for routing requests between clients and multiple underlying MCP servers",
   "main": "./dist/index.js",
   "bin": {
-    "hypertool-mcp": "./dist/bin.js"
+    "iflow-mcp-toolprint-hypertool-mcp": "./dist/bin.js"
   },
   "scripts": {
     "start": "node dist/bin.js",
